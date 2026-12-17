@@ -15,7 +15,7 @@ from email.mime.multipart import MIMEMultipart
 from email.message import EmailMessage
 import base64
 
-GOOGLE_API_KEY = "AIzaSyDDmTosHLLulk4lId8Xj1LFBWh-OyjSci0"
+GOOGLE_API_KEY = ""
 genai.configure(api_key=GOOGLE_API_KEY)
 
 # Model configuration
